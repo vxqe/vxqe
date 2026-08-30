@@ -4,6 +4,7 @@
 
 ### STUDENT • WEB DEVELOPER • DISCORD DEVELOPER • GAMER
 
+
 <br>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+profile.;I+like+creating+things+with+code.;Always+learning+something+new." />
