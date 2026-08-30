@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vxqe/vxqe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# FICKY ALVIANO
 
-Here are some ideas to get you started:
+`STUDENT` • `WEB DEVELOPER` • `GAMER`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+[WEBSITE](https://ficky.my.id) •
+[GITHUB](https://github.com/vxqe) •
+[DISCORD](https://discord.gg/7ug7zW5wyD)
+
+</div>
+
+---
+
+## About Me
+
+Hello! I'm a student and developer interested in technology, web development, and Discord.
+
+## Skills
+
+HTML • CSS • JavaScript • Python
+
+## Projects
+
+### Personal Website
+My personal website and profile.
+
+### Discord Bot
+A custom Discord bot project.
