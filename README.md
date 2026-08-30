@@ -59,7 +59,7 @@ My goal is to continue learning and build more useful and interesting projects.
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=github,acode" />
 
 </p>
 
