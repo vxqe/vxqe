@@ -95,21 +95,9 @@ Features may include:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&theme=transparent" />
-
 <br>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vxqe&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
-# Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vxqe&theme=github-compact&hide_border=true" />
 
 </div>
 
