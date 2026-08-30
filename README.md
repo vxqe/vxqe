@@ -65,32 +65,6 @@ My goal is to continue learning and build more useful and interesting projects.
 
 ---
 
-# Projects
-
-## Personal Website
-
-A personal website where I share information about myself, my projects, and my social links.
-
-🔗 Repository:
-https://ficky.my.id
-
----
-
-## Discord Bot
-
-A custom Discord bot created with useful features for communities and servers.
-
-Features may include:
-
-- Moderation
-- Welcome messages
-- Utility commands
-- Server information
-- Member information
-- Custom commands
-
----
-
 # GitHub Statistics
 
 <div align="center">
