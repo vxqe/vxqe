@@ -59,7 +59,7 @@ My goal is to continue learning and build more useful and interesting projects.
 
 <p>
   
-<img src="https://skillicons.dev/icons?i=android,git,github,bash,linux" />
+<img src="https://skillicons.dev/icons?i=androidstudio,git,github,bash,linux" />
   
 </p>
 ---
