@@ -58,11 +58,10 @@ My goal is to continue learning and build more useful and interesting projects.
 ### Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=github,acode" />
+  
+<img src="https://skillicons.dev/icons?i=androidstudio,git,github,linux,vscode" />
 
 </p>
-
 ---
 
 # GitHub Statistics
