@@ -65,18 +65,6 @@ My goal is to continue learning and build more useful and interesting projects.
 </p>
 ---
 
-# GitHub Statistics
-
-<div align="center">
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vxqe&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
 # Currently
 
 ```text
