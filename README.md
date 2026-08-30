@@ -8,81 +8,61 @@
 
 </div>---
 
-About Me
+ABOUT ME
 
 Hello! I'm a student and developer interested in technology, web development, and Discord.
 
-I enjoy learning new things, building projects, and exploring different technologies. Currently, I'm focusing on improving my programming skills and creating more interesting projects.
+I enjoy learning new things, building projects, and exploring different technologies. Currently, I'm focused on improving my programming skills and creating more projects.
 
 ---
 
-Skills
+SKILLS
 
-HTML • CSS • JavaScript • Python
-
-Currently Learning
-
-- Web Development
-- Backend Development
-- Discord Bot Development
-- Game Development
+"HTML" • "CSS" • "JAVASCRIPT" • "PYTHON"
 
 ---
 
-Projects
+CURRENTLY LEARNING
 
-Personal Website
+"WEB DEVELOPMENT" • "BACKEND DEVELOPMENT" • "DISCORD BOTS" • "GAME DEVELOPMENT"
+
+---
+
+PROJECTS
+
+PERSONAL WEBSITE
 
 My personal website and profile.
 
-Discord Bot
+DISCORD BOT
 
 A custom Discord bot project.
 
-Web Projects
+WEB PROJECTS
 
 A collection of websites, landing pages, and other projects created while learning web development.
 
-Experiments
+EXPERIMENTS
 
 Small projects and experiments created to explore new technologies and improve my programming skills.
 
 ---
 
-Interests
+INTERESTS
 
-- 💻 Programming
-- 🌐 Web Development
-- 🤖 Discord Bots
-- 🎮 Gaming
-- 🕹️ Game Development
-- 🐧 Linux & Technology
+"PROGRAMMING" • "WEB DEVELOPMENT" • "DISCORD" • "GAMING" • "GAME DEVELOPMENT"
 
 ---
 
-Goals
+GOALS
 
 My goal is to continue improving my skills and turn my ideas into real projects.
 
-Currently, I'm working on:
-
-- Building better websites
-- Learning more programming languages
-- Creating Discord-related projects
-- Exploring backend development
-- Learning game development
+"LEARN" • "BUILD" • "IMPROVE"
 
 ---
 
-GitHub
-
-Here you can find projects, experiments, and other things I create while learning and improving my skills.
-
-Feel free to explore my repositories.
-
----
-
-<div align="center">Thanks for visiting! 👋
+<div align="center">THANKS FOR VISITING!
 
 "KEEP LEARNING" • "KEEP BUILDING" • "KEEP IMPROVING"
 
